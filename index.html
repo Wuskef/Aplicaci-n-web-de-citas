@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width,initial-escale=1"/>
+        <title>DavanteDent</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="header">
+                <img src="logo.png" alt="DavanteDent logo" class="logo">
+        </header>
+        <section id="formulario">
+            <h2>Gestionar citas</h2>
+            <form id="formCita">
+                <input type="hidden" id="idCita">
+                <label>
+                    Fecha y hora: 
+                    <input type="datetime-local" id="fecha" required>
+                </label>
+                <label>
+                    Nombre: 
+                    <input type="text" id="nombre" required>
+                </label>
+                <label>
+                    Apellidos: 
+                    <input type="text" id="apellidos" required>
+                </label>
+                <label>
+                    DNI: 
+                    <input type="text" id="dni" required>
+                </label>
+                <label for="telefono">
+                    Teléfono: 
+                    <input type="tel" id="telefono" required>
+                </label>
+                <label>
+                    Fecha de nacimiento: 
+                    <input type="date" id="nacimiento" required>
+                </label>
+                <label>
+                    Observaciones 
+                    <textarea id="observaciones"></textarea>
+                </label>
+                <button type="submit">Guardar</button>
+            </form>
+        </section>
+        <script src="app.js"></script>
+        </body>
+        <section id="tablaCitas">
+            <h2>Citas registradas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Fecha</th>
+                        <th>Paciente</th>
+                        <th>Teléfono</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="listaCitas">
+                    <tr>
+                        <td colspan="5">Dato vacío</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <footer class="footer">
+    <p>Teléfono: 900 123 456</p>
+    <p>Email: contacto@davantedent.com</p>
+    <p>Facebook: <a href="#">DavanteDent</a></p>
+    <p>Horario: Lunes a Viernes 09:00 – 20:00, Sábados 10:00 – 14:00, Domingos Cerrado</p>
+    <p>© 2025 — Todos los derechos reservados.</p>
+</footer>
+</html>
